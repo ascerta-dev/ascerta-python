@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.0-alpha.4](https://github.com/ascerta-dev/ascerta-python/compare/v0.1.0-alpha.3...v0.1.0-alpha.4) (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* **python:** drop support for Python 3.10
+
+### Chores
+
+* **python:** drop support for Python 3.10 ([effbcd9](https://github.com/ascerta-dev/ascerta-python/commit/effbcd9b122fb649f7c92e6c94ad22afbfcd8b65))
+
 ## [0.1.0-alpha.3](https://github.com/ascerta-dev/ascerta-python/compare/v0.1.0-alpha.2...v0.1.0-alpha.3) (2026-10-22)
 
 
